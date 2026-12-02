@@ -1,0 +1,8 @@
+# stb library (per user request: keep out of the repo)
+stb/
+stb_image_write.h
+
+# compiled binaries
+*.exe
+*.o
+*.obj

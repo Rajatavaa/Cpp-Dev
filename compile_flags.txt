@@ -1,0 +1,7 @@
+--target=x86_64-w64-mingw32
+-std=c++17
+-IC:/Users/DELL/scoop/apps/gcc/current/include/c++/15.2.0
+-IC:/Users/DELL/scoop/apps/gcc/current/include/c++/15.2.0/x86_64-w64-mingw32
+-IC:/Users/DELL/scoop/apps/gcc/current/x86_64-w64-mingw32/include
+-IC:/Users/DELL/scoop/apps/gcc/current/lib/gcc/x86_64-w64-mingw32/15.2.0/include
+-IC:/Users/DELL/scoop/apps/gcc/current/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed
